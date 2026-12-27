@@ -2,7 +2,7 @@
 
 Reproductor de música web. Cada usuario sube sus canciones con su portada, las escucha y guarda las que le gustan.
 
-[Código del backend](https://github.com/CopyCatMe/VibeWabe-PFinal-Backend)
+[Código del backend](https://github.com/CopyCatMe/VibeWave-PFinal-Backend)
 
 ## Qué hace
 
@@ -18,15 +18,15 @@ Reproductor de música web. Cada usuario sube sus canciones con su portada, las 
 - React 19, React Router y Vite
 - Tailwind CSS 4
 - Cloudinary para guardar el audio y las imágenes
-- API propia con Next.js y MongoDB, en el [repositorio del backend](https://github.com/CopyCatMe/VibeWabe-PFinal-Backend)
+- API propia con Next.js y MongoDB, en el [repositorio del backend](https://github.com/CopyCatMe/VibeWave-PFinal-Backend)
 
 ## Instalación
 
 Necesitas Node.js y tener el backend en marcha.
 
 ```bash
-git clone https://github.com/CopyCatMe/VibeWabe-PFinal.git
-cd VibeWabe-PFinal
+git clone https://github.com/CopyCatMe/VibeWave-PFinal.git
+cd VibeWave-PFinal
 npm install
 ```
 

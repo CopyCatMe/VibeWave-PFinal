@@ -1,8 +1,8 @@
-# VibeWabe
+# VibeWave
 
 Reproductor de música web. Cada usuario sube sus canciones con su portada, las escucha y guarda las que le gustan.
 
-**[Ver la aplicación](https://vibe-wabe-olive.vercel.app)** · [Código del backend](https://github.com/CopyCatMe/VibeWabe-PFinal-Backend)
+[Código del backend](https://github.com/CopyCatMe/VibeWabe-PFinal-Backend)
 
 ## Qué hace
 
